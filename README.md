@@ -1003,3 +1003,5 @@ Start with the [documentation index](docs/README.md). Read
 ## License
 
 Scribe is released under the [MIT License](LICENSE).
+
+Based on [Meet2Notes](https://github.com/estebanstifli/Meet2Notes).
